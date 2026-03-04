@@ -1,5 +1,7 @@
 # PS-Web Gestion — Plateforme SaaS multi-tenant
 
+https://gestions.psweb.fr/
+
 > Projet professionnel : gestion complète pour artisans et PME (devis, factures, projets, tâches, paiements, portail client).  
 > **Repo principal privé** — ce README décrit le projet et les choix techniques.
 
@@ -56,72 +58,6 @@
 
 ---
 
-## Captures d’écran (à ajouter)
-
-Les images ci-dessous sont à placer dans un dossier `docs/` ou `screenshots/` au sein du repo vitrine, puis référencées dans le README.
-
-### 1. `docs/screenshot-dashboard.png`  
-**Contenu** : Vue du **tableau de bord** après connexion (dashboard principal avec widgets / résumés selon le rôle).  
-**Objectif** : montrer l’interface principale et le niveau de finition.
-
-### 2. `docs/screenshot-devis-factures.png`  
-**Contenu** : **Liste des devis** ou **liste des factures** (avec statuts, filtres visibles).  
-**Objectif** : montrer le cœur métier (devis/facturation).
-
-### 3. `docs/screenshot-terrain.png`  
-**Contenu** : **Mode terrain** sur mobile (ou vue mobile du flux devis terrain / paiement).  
-**Objectif** : illustrer le volet mobile et terrain.
-
-### 4. `docs/screenshot-portail-client.png`  
-**Contenu** : **Portail client** (vue client : liste de ses devis/factures ou page de détail).  
-**Objectif** : montrer la séparation des espaces (organisation vs client).
-
-### 5. `docs/screenshot-kanban.png` (optionnel)  
-**Contenu** : **Vue Kanban des tâches** (colonnes type À faire / En cours / Terminé).  
-**Objectif** : montrer la gestion de projet.
-
----
-
-## Structure du repo vitrine (suggestion)
-psweb-gestion-showcase/
-├── README.md # Ce contenu
-├── docs/
-│ ├── screenshot-dashboard.png
-│ ├── screenshot-devis-factures.png
-│ ├── screenshot-terrain.png
-│ ├── screenshot-portail-client.png
-│ └── screenshot-kanban.png
-└── (pas de code source)
-
---- 
-
-## Aperçu
-
-| Dashboard | Devis & factures | Mode terrain |
-|-----------|------------------|--------------|
-| ![Dashboard](docs/screenshot-dashboard.png) | ![Devis](docs/screenshot-devis-factures.png) | ![Terrain](docs/screenshot-terrain.png) |
-
-| Portail client | Tâches (Kanban) |
-|----------------|-----------------|
-| ![Portail](docs/screenshot-portail-client.png) | ![Kanban](docs/screenshot-kanban.png) |
-
----
-
 Auteur
 Stéphane PIERRE — PS-Web
 Site : psweb.fr · Contact : contact@psweb.fr
-
-
----
-
-## Résumé des images à préparer
-
-| Fichier | Emplacement suggéré | Ce que ça doit montrer |
-|--------|----------------------|-------------------------|
-| **screenshot-dashboard.png** | `docs/screenshot-dashboard.png` | Tableau de bord principal (widgets, résumés). |
-| **screenshot-devis-factures.png** | `docs/screenshot-devis-factures.png` | Liste devis ou factures avec statuts/filtres. |
-| **screenshot-terrain.png** | `docs/screenshot-terrain.png` | Écran mode terrain sur mobile (devis ou paiement). |
-| **screenshot-portail-client.png** | `docs/screenshot-portail-client.png` | Portail client : liste ou détail devis/factures. |
-| **screenshot-kanban.png** | `docs/screenshot-kanban.png` | Vue Kanban des tâches (colonnes de statut). |
-
-Tu peux réduire à 2–3 images (dashboard + devis/factures + terrain) si tu veux garder le README très court. Les libellés et chemins (`docs/`, noms de fichiers) sont à adapter si tu choisis une autre arborescence pour le repo vitrine.
